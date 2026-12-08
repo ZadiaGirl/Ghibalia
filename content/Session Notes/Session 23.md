@@ -11,3 +11,10 @@ Learns of the severence ritual, they begin to fly to the cave with Ajax
 Acid rain storm hits while rowan is on watch. 
 
 Mars learns that the storms a natural repercussion of the misbalance of the magical fields,  
+
+Frick writes a new song
+
+# Sprig 17th, 1305
+Mars sees a caravan in the night, but lets it pass without interacting with it. 
+
+Florin 
