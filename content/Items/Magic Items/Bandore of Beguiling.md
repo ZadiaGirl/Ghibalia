@@ -13,6 +13,7 @@ As an action, you can use a bardic inspiration die to play one of the following 
 - Song of War: give creatures, up to your cha modifier, advantage on their next attack. 
 - Song of Healing: give creatures, up to your cha modifier, 1d4 temp HP
 - Song of Carl: Creatures up to your cha modifier make a wisdom saving throw or become charmed. While charmed the target becomes deeply sad and cries in agony. They can remake the save at the end of their turn.
+- Song of Misty: When you sing this song, you can choose a creature to gain HP equal to the roll of your bardic inspiration die
 
 %%
 - Song of the Brave: Creatures up to your cha modifier become immune to being frightened. Requires concentration. 
