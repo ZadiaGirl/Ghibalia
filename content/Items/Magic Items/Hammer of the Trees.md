@@ -16,3 +16,5 @@ The hammer _upgrades_ with each Divine Smite.
 2) 20:
 3) 40:
 %%
+## Enchanted Leather Grip
+When applied to a strength based melee weapon, that weapon gains +1 to hit. If you are making an attack with advantage, that becomes a +2

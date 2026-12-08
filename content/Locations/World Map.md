@@ -1,1 +1,1 @@
-![[Ghibalia Worldmap.png]]
+![[Ghibalia Worldmap.webp]]

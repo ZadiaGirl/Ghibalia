@@ -1,19 +1,33 @@
 ---
 title: Magic
 ---
-# Info
+# Magic
+## Magic Info
+
+- [[Connecting to the Field]]
 - [[Elements]]
 - [[Fields]]
 - [[Sources]]
-# Potions
+
+## Potions
+
 - [[Bartlin's Brew]]
-- [[Giamelon Potion]]
+- [[Break Necrotic Lock]]
 - [[Delayed Drowning Weed]]
-# Spells
-- [[Tinder Spell]]
-# Sources
+- [[Entangling]]
+- [[Giamelon Potion]]
+- [[Orfin Pox Antidote]]
+- [[Potion of Haste]]
+- [[Stabalizing Potion]]
+
+## Sources
+
 - [[Amythorn]]
 
-# [[Herbalist Journal|From The Herbalist Journal]]
-- [[Bartlin's Brew]]
-- [[Delayed Drowning Weed]]
+## Spells
+
+- [[Dust Tornado]]
+- [[Magnetize]]
+- [[Phase Sand]]
+- [[Tinder Spell]]
+

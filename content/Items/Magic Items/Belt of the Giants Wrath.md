@@ -1,0 +1,1 @@
+The wearer gains a +3 to their strength score. When you enter a rage, your first melee attack gets advantage. 

@@ -1,8 +1,7 @@
 ---
 title: Locations
 ---
-
-![[Ghibalia Worldmap.png]]
+![[Ghibalia Worldmap.webp]]
 # Locations
 - [[World Map]]
 

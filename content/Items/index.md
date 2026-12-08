@@ -12,6 +12,7 @@ title: Items
 
 - [[Herbalist Journal]]
 - [[Invitation to Shanda]]
+- [[Okeen's Journal]]
 - [[Ormlin's Journal]]
 - [[Wispin's Journal]]
 
@@ -22,6 +23,7 @@ title: Items
 - [[Druid Pearl]]
 - [[Grimoire of Elements]]
 - [[Hammer of the Trees]]
+- [[Marble Mortar and Pestle]]
 - [[Staff of the Ancients]]
 - [[Topor]]
 

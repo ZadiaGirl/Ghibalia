@@ -3,4 +3,4 @@ tags:
   - god
 draft: "true"
 ---
-The god of the tropics,
+The god of the tropics, 

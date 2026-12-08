@@ -1,7 +1,6 @@
 ---
 tags:
   - item
-draft: "false"
 ---
 The grimoire is rumored to be written by a _strange, giant, magical cat with wings_ named [[Freya]]. In the _Seals & Keys_ book the party discovered that the grimoire is an intrigal part in 
 
@@ -13,8 +12,9 @@ You can use one of the following effects 1/day
 
 
 # Attunement: 
-When you are attuned to the grimoire, you can use an action to make a [[Connecting to the Field#Connecting|connection roll]]. 
-When you have used this roll to gain Lv 1 in an element, you level up the grimoire. The first level just requires 1 connection, after that you will need to connect to more fields to fully level the grimoire.
+When you are attuned to the grimoire, you can use an action once a day to make a [[Connecting to the Field#Connecting|connection roll]]. 
+When you have used this roll to gain a level in an element, you level up the grimoire. The first level just requires 1 connection, after that you will need to connect to more fields to fully level the grimoire.
+
 %%
 ## Level 1
 You gain a +2 to your connection strength rolls.
@@ -23,3 +23,5 @@ You gain a +2 to your connection strength rolls.
 
 ## Level 3 (Requires 9 connected fields)
 %%
+# Leather Book Sleave
+When you roll to connect, you get a +1 to your connection die. Spells attacks made that share the element of the field you are currently connected to have advantage. 
