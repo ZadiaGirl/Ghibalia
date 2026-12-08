@@ -1,7 +1,7 @@
 ---
 tags:
   - creature
-draft: "true"
+draft: "false"
 ---
 ![[Moniki.png]]
 
